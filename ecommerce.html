@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Header</title>
+  <link rel="stylesheet" href="ecommerce.css ">
+  <link rel="stylesheet" href="ecommerce.js">
+</head>
+<body>
+
+<header class="header">
+
+  <div class="logo">
+    <h2>A&M</h2>
+  </div>
+
+  <nav class="nav">
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="login.html">Login</a>
+    <a href="#">Blog</a>
+    <a href="#">Contact Us</a>
+  </nav>
+
+  <div class="icons">
+    <span title="Search">🔍</span>
+    <span title="Wishlist">❤️</span>
+    <span title="Cart">🛒</span>
+    <a title="Login" href="login.html">👤</a>
+
+  </div>
+</header>
+
+<section class="banner">
+  <div class="banner-content">
+    <h1>Discover Your Style</h1>
+    <p>
+      Shop the latest trends with unbeatable prices.
+      Fresh arrivals every week just for you.
+    </p>
+    <button class="shop-btn" onclick="shopNow()">
+      Shop Now <span class="arrow">➜</span>
+    </button>
+  </div>
+</section>
+
+<section class="categories-section">
+  <div class="section-header">
+    <h3>Shop by Categories</h3>
+    <div class="slider-controls">
+      <button id="prevBtn">‹</button>
+      <button id="nextBtn">›</button>
+    </div>
+  </div>
+
+  <div class="slider-container">
+    <div class="slider" id="categorySlider">
+      
+      <div class="category-card">
+        <img src="images/casual.jpg" alt="Casual Wear">
+        <button class="overlay-btn">Casual Wear</button>
+      </div>
+
+      <div class="category-card">
+        <img src="images/western.jpg" alt="Western Wear">
+        <button class="overlay-btn">Western Wear</button>
+      </div>
+
+      <div class="category-card">
+        <img src="images/ethinic.jpg" alt="Ethnic Wear">
+        <button class="overlay-btn">Ethnic Wear</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="bestsellers">
+  <h2>Our Bestsellers</h2>
+
+  <div class="product-grid">
+    
+    <div class="product-card">
+      <div class="image-container">
+        <img src="images/nike.jpg" alt="Product 1">
+        <button class="add-to-cart">Add to Cart</button>
+        <span class="wishlist">♡</span>
+      </div>
+      <div class="product-info">
+        <p class="brand">Nike</p>
+        <p class="model">Air Max 270</p>
+        <p class="price">$15000</p>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="image-container">
+        <img src="images/H&M.jpg" alt="Product 2">
+        <button class="add-to-cart">Add to Cart</button>
+        <span class="wishlist">♡</span>
+      </div>
+      <div class="product-info">
+        <p class="brand">H&M</p>
+        <p class="model">Bodycon</p>
+        <p class="price">$180</p>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="image-container">
+        <img src="images/zara.jpg" alt="Product 3">
+        <button class="add-to-cart">Add to Cart</button>
+        <span class="wishlist">♡</span>
+      </div>
+      <div class="product-info">
+        <p class="brand">Zara</p>
+        <p class="model">Bag</p>
+        <p class="price">$120</p>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="image-container">
+        <img src="images/zudio.jpg" alt="Product 4">
+        <button class="add-to-cart">Add to Cart</button>
+        <span class="wishlist">♡</span>
+      </div>
+      <div class="product-info">
+        <p class="brand">zudio</p>
+        <p class="model">Baggy</p>
+        <p class="price">$95</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="exclusive-offer">
+  <div class="offer-card">
+    
+    <div class="offer-image">
+      <img src="images/watch.jpg" alt="Exclusive Deal">
+    </div>
+
+    <div class="offer-content">
+      <h2>Exclusive Offer</h2>
+      <p class="offer-description">
+        Grab this limited-time deal on our best-selling products. 
+        Hurry up before the offer ends!
+      </p>
+
+      <div class="countdown">
+        <div>
+          <span id="days">00</span>
+          <small>Days</small>
+        </div>
+        <div>
+          <span id="hours">00</span>
+          <small>Hours</small>
+        </div>
+        <div>
+          <span id="minutes">00</span>
+          <small>Minutes</small>
+        </div>
+        <div>
+          <span id="seconds">00</span>
+          <small>Seconds</small>
+        </div>
+      </div>
+
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+<section class="testimonials">
+  <div class="testimonials-header">
+    <h2>What Our Customers Say</h2>
+    <div class="slider-controls">
+      <button id="prevBtn" aria-label="Previous testimonial">❮</button>
+      <button id="nextBtn" aria-label="Next testimonial">❯</button>
+    </div>
+  </div>
+
+  <div class="slider-wrapper">
+    <div class="slider" id="testimonialSlider">
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="review">
+          Amazing quality and fast delivery! I’m very satisfied with my purchase.
+        </p>
+        <div class="customer">
+          <img src="https://i.pravatar.cc/100?img=1" alt="Customer Sarah">
+          <span>Sarah Johnson</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★☆</div>
+        <p class="review">
+          Great customer service and the product exceeded my expectations.
+        </p>
+        <div class="customer">
+          <img src="https://i.pravatar.cc/100?img=2" alt="Customer Michael">
+          <span>Michael Lee</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="review">
+          I love shopping here. The website is easy to use and the products are excellent!
+        </p>
+        <div class="customer">
+          <img src="https://i.pravatar.cc/100?img=3" alt="Customer Emily">
+          <span>Emily Davis</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="signup-section">
+  <div class="signup-card">
+<div class="signup-left">
+      <div class="logo">A&M</div>
+    </div>
+
+    <div class="signup-right">
+      <h2>Create a New Account</h2>
+
+      <form>
+        <div class="input-group">
+          <input type="text" placeholder="First Name" required>
+          <input type="text" placeholder="Last Name" required>
+        </div>
+
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+
+        <label class="checkbox">
+          <input type="checkbox" required>
+          <span>I agree to the terms and conditions</span>
+        </label>
+
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+
+    
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3 class="site-title">ShopEase</h3>
+
+      <div class="social-icons">
+        <span class="icon">🌐</span>
+      </div>
+
+      <p class="copyright">
+        © 2025 ShopEase. All rights reserved.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Features</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Subscribe</h4>
+      <p>Get updates and special offers.</p>
+
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
